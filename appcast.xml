@@ -7,28 +7,28 @@
 
   <!-- macOS (Sparkle reads this) -->
   <item>
-    <title>Version 1.0.3 (macOS)</title>
-    <sparkle:version>1.0.3</sparkle:version>
-    <sparkle:shortVersionString>1.0.3</sparkle:shortVersionString>
-    <pubDate>Thu, 15 Oct 2026 03:22:37 GMT</pubDate>
+    <title>Version 1.0.5 (macOS)</title>
+    <sparkle:version>1.0.5</sparkle:version>
+    <sparkle:shortVersionString>1.0.5</sparkle:shortVersionString>
+    <pubDate>Fri, 04 Dec 2026 15:44:49 GMT</pubDate>
     <enclosure
-      url="https://github.com/RiffaAlfaridziPriatna/gump-desktop-releases/releases/download/2026-10-14/Gump-MacOS-v1.0.3.zip"
+      url="https://github.com/RiffaAlfaridziPriatna/gump-desktop-releases/releases/download/2026-12-04/Gump-MacOS-v1.0.5.zip"
       sparkle:os="macos"
-      sparkle:edSignature="N5iAI/JS4Gcx4mmU3VL617TK6lT5gR37Kq8Wo6/G8HbbbwQCpi4m2rRY0Y8Uezn79kGtXqHPr9Z7wU8Cfk04Cw=="
-      length="42860050"
+      sparkle:edSignature="dYxTIdzVy+gUkwUoETV992W+q8riFoaaiAR6GJdaj9c1rMham3RleJ8oqZkiaEUr5sEjzgUBgeQy7l+dHTytAg=="
+      length="47147117"
       type="application/octet-stream"/>
   </item>
 
   <!-- Windows (WinSparkle reads this) -->
   <item>
-    <title>Version 1.0.2.0 (Windows)</title>
-    <sparkle:version>1.0.2.0</sparkle:version>
-    <sparkle:shortVersionString>1.0.2.0</sparkle:shortVersionString>
-    <pubDate>Thu, 15 Oct 2026 03:22:37 GMT</pubDate>
+    <title>Version 1.0.4.0 (Windows)</title>
+    <sparkle:version>1.0.4.0</sparkle:version>
+    <sparkle:shortVersionString>1.0.4.0</sparkle:shortVersionString>
+    <pubDate>Fri, 04 Dec 2026 15:44:49 GMT</pubDate>
     <enclosure
-      url="https://github.com/RiffaAlfaridziPriatna/gump-desktop-releases/releases/download/2026-10-14/Gump-Windows-v1.0.2.0.zip"
+      url="https://github.com/RiffaAlfaridziPriatna/gump-desktop-releases/releases/download/2026-12-04/Gump-Windows-v1.0.4.0.zip"
       sparkle:os="windows"
-      length="30636086"
+      length="33449933"
       type="application/octet-stream"/>
   </item>
 </channel>
