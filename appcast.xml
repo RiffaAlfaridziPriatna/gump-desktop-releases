@@ -10,12 +10,12 @@
     <title>Version 1.0.5 (macOS)</title>
     <sparkle:version>1.0.5</sparkle:version>
     <sparkle:shortVersionString>1.0.5</sparkle:shortVersionString>
-    <pubDate>Fri, 04 Dec 2026 15:44:49 GMT</pubDate>
+    <pubDate>Thu, 24 Dec 2026 22:11:40 GMT</pubDate>
     <enclosure
-      url="https://github.com/RiffaAlfaridziPriatna/gump-desktop-releases/releases/download/2026-12-04/Gump-MacOS-v1.0.5.zip"
+      url="https://github.com/RiffaAlfaridziPriatna/gump-desktop-releases/releases/download/2026-12-24/Gump-MacOS-v1.0.5.zip"
       sparkle:os="macos"
-      sparkle:edSignature="dYxTIdzVy+gUkwUoETV992W+q8riFoaaiAR6GJdaj9c1rMham3RleJ8oqZkiaEUr5sEjzgUBgeQy7l+dHTytAg=="
-      length="47147117"
+      sparkle:edSignature="RThQgS44R04NxScSl2MSzDudMCgtYrraJZ3Iw46hD4unaBxerNXgoEAFyto0NR/T3Bnib47xV6wAdgW4GiQ9Cg=="
+      length="47147764"
       type="application/octet-stream"/>
   </item>
 
@@ -24,11 +24,11 @@
     <title>Version 1.0.4.0 (Windows)</title>
     <sparkle:version>1.0.4.0</sparkle:version>
     <sparkle:shortVersionString>1.0.4.0</sparkle:shortVersionString>
-    <pubDate>Fri, 04 Dec 2026 15:44:49 GMT</pubDate>
+    <pubDate>Thu, 24 Dec 2026 22:11:40 GMT</pubDate>
     <enclosure
-      url="https://github.com/RiffaAlfaridziPriatna/gump-desktop-releases/releases/download/2026-12-04/Gump-Windows-v1.0.4.0.zip"
+      url="https://github.com/RiffaAlfaridziPriatna/gump-desktop-releases/releases/download/2026-12-24/Gump-Windows-v1.0.4.0.zip"
       sparkle:os="windows"
-      length="33449933"
+      length="33449943"
       type="application/octet-stream"/>
   </item>
 </channel>
